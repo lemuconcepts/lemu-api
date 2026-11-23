@@ -1,31 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lume Studio</title>
-  <link rel="stylesheet" href="/styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lume Studio creates premium websites, brands, apps, and digital experiences for real estate, professional firms, and growing businesses." />
+  <title>Lume Studio | Creative Digital Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <button class="menu-toggle" aria-expanded="false" aria-label="Menu">☰</button>
-  <nav class="main-nav">
-    <a href="#work">Work</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Lume Studio home">
+      <span class="brand-mark" aria-hidden="true"><i></i><b></b></span>
+      <span class="brand-type"><strong>LUME <em>STUDIO</em><sup>®</sup></strong><small>CREATIVE DIGITAL AGENCY</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#services">Services <span>⌄</span></a>
+      <a href="#industries">Industries <span>⌄</span></a>
+      <a href="#work">Portfolio</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#contact">Get a Quote <span>→</span></a>
+    </nav>
+  </header>
 
   <main>
-    <h1>Lume Studio</h1>
-    <form id="quote-form">
-      <input name="name" placeholder="Name" required>
-      <input name="email" type="email" placeholder="Email" required>
-      <input name="project" placeholder="Project" required>
-      <textarea name="message" placeholder="Details" required></textarea>
-      <button type="submit">Send inquiry</button>
-    </form>
-    <p>&copy; <span id="year"></span> Lume Studio</p>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">WEB DESIGN <span>|</span> BRANDING <span>|</span> PHOTO &amp; VIDEO <span>|</span> AI SOLUTIONS</p>
+        <h1>Professional Websites<br>for Real Estate,<br><span>Law Firms &amp; Businesses</span></h1>
+        <p class="hero-copy">Lume Studio creates high-performance websites, powerful brands,<br class="desktop-only"> and visual content that build trust, generate leads, and grow your business.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#work">See Our Work <span>→</span></a>
+          <a class="button button-outline" href="#services">Our Services</a>
+        </div>
+      </div>
+      <div class="service-highlights">
+        <article class="highlight-card"><span class="line-icon">⌂</span><div><h3>Real Estate Websites</h3><p>Listings, lead generation &amp; agent branding</p></div></article>
+        <article class="highlight-card"><span class="line-icon">⚖</span><div><h3>Professional Firms</h3><p>Law, accounting, consulting &amp; more</p></div></article>
+        <article class="highlight-card"><span class="line-icon">▱</span><div><h3>Custom Web Design</h3><p>Modern, AI-powered &amp; results-driven</p></div></article>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Industries served">
+      <p>Built for professionals in<br>real estate, law and business.</p>
+      <span class="trust-word">REAL ESTATE</span><span class="trust-word serif">Property</span><span class="trust-word">LEGAL</span><span class="trust-word">CONSULTING</span><span class="trust-word">SMALL BUSINESS</span>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading"><p class="eyebrow dark">WHAT WE DO</p><h2>Digital experiences that<br><span>move business forward.</span></h2><p>From a polished first impression to the tools that turn visitors into clients, we bring strategy, design, and technology together.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-number">01</div><div class="service-symbol">✳</div><h3>Website Design</h3><p>Responsive, custom websites designed to communicate value and convert visitors into inquiries.</p><a href="#contact">Explore web design ↗</a></article>
+        <article class="service-card"><div class="service-number">02</div><div class="service-symbol">▣</div><h3>Apps &amp; Web Platforms</h3><p>Useful digital products, booking experiences, client portals, and custom business tools.</p><a href="#contact">Explore app development ↗</a></article>
+        <article class="service-card"><div class="service-number">03</div><div class="service-symbol">✧</div><h3>AI Solutions</h3><p>Practical AI-powered workflows that help businesses respond faster and work smarter.</p><a href="#contact">Explore AI solutions ↗</a></article>
+        <article class="service-card"><div class="service-number">04</div><div class="service-symbol">◈</div><h3>Brand &amp; Visuals</h3><p>Brand identity, photography, video, and creative assets that make your business memorable.</p><a href="#contact">Explore creative services ↗</a></article>
+      </div>
+    </section>
+
+    <section class="industry-section" id="industries">
+      <div><p class="eyebrow">WHO WE WORK WITH</p><h2>Designed around<br>your industry.</h2></div>
+      <div class="industry-list">
+        <div><span>01</span><h3>Real Estate</h3><p>Agent and brokerage websites, property showcases, and lead capture.</p><b>↗</b></div>
+        <div><span>02</span><h3>Law &amp; Professional Firms</h3><p>Credible, clear digital experiences that help clients take the next step.</p><b>↗</b></div>
+        <div><span>03</span><h3>Growing Businesses</h3><p>Modern websites and custom tools for ambitious local businesses.</p><b>↗</b></div>
+      </div>
+    </section>
+
+    <section class="work-section section" id="work">
+      <div class="work-intro"><p class="eyebrow dark">SELECTED WORK</p><h2>Make your next<br><span>first impression count.</span></h2><p>Every project starts with your goals. We shape the right digital experience around your audience, your brand, and your business.</p><a class="text-link" href="#contact">Start a project ↗</a></div>
+      <div class="work-preview"><div class="browser-bar"><i></i><i></i><i></i><span>yourbusiness.com</span></div><div class="preview-content"><small>PROPERTY • PEOPLE • PLACE</small><h3>Find a place<br>to call home.</h3><p>A sample digital experience for a modern real estate brand.</p><span class="preview-button">Explore properties →</span></div></div>
+    </section>
+
+    <section class="about-section" id="about"><p class="eyebrow">THE LUME APPROACH</p><h2>Illuminate your vision.</h2><p>We combine thoughtful design, modern technology, and clear communication to create digital experiences that help businesses look their best and grow with confidence.</p></section>
+
+    <section class="contact-section" id="contact">
+      <div><p class="eyebrow">LET'S CREATE SOMETHING GREAT</p><h2>Have a project<br>in mind?</h2><p>Tell us what you're building. We'll get back to you to discuss the right solution.</p><a class="contact-email" href="mailto:hello@lumestudio.com">hello@lumestudio.com ↗</a></div>
+      <form id="quote-form">
+        <label>Your name<input name="name" required placeholder="Name"></label>
+        <label>Email address<input type="email" name="email" required placeholder="you@company.com"></label>
+        <label>What do you need?<select name="project"><option>Website design</option><option>Mobile app or web platform</option><option>AI solutions</option><option>Branding, photo or video</option><option>Not sure yet</option></select></label>
+        <label>Tell us about your project<textarea name="message" rows="3" placeholder="A few details about your goals..."></textarea></label>
+        <button class="button button-gold" type="submit">Prepare inquiry <span>→</span></button>
+        <p class="form-note" id="form-note">This demo form opens an email draft; connect it to your preferred form service before launch.</p>
+      </form>
+    </section>
   </main>
 
-  <script src="/script.js" defer></script>
+  <footer><a class="footer-brand" href="#home">LUME STUDIO<small>CREATIVE DIGITAL AGENCY</small></a><p>© <span id="year"></span> Lume Studio. All rights reserved.</p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
 </body>
 </html>
