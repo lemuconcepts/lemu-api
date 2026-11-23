@@ -1,0 +1,6 @@
+.gitignore
+.assetsignore
+README.md
+package.json
+wrangler.jsonc
+index.ts
