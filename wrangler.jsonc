@@ -1,6 +1,8 @@
 {
   "name": "lemu-api",
- "main": "index.ts",
-  "compatibility_date": "2026-11-01"
+  "main": "index.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./"
+  }
 }
-
