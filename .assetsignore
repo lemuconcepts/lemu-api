@@ -1,6 +1,13 @@
+node_modules
+.git
 .gitignore
 .assetsignore
 README.md
 package.json
+package-lock.json
+bun.lock
+bun.lockb
 wrangler.jsonc
 index.ts
+src
+tsconfig.json
